@@ -1,1 +1,1 @@
-Welcome to the BetaNM wiki!
+# Issues pro Betu Nové mapování
