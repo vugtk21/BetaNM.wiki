@@ -12,5 +12,17 @@ Navíc kresba značky je daleko menší, 312.575x408.908, což asi není konečn
 
 # Jak překreslit rastrovou značku do vektorové?
 Snadno, stačí dodržet podobné zásady jako v CAD nebo jiných vektorových kreslítcích.
-1. Obkreslíme všechny tvary tenkou kontrastní barvou tak, abychom byli vždy co nejvíce ve středu rastru
-2. Svislé a vodorovné čáry kreslíme tak, že zapneme mřížku **View | Page Grid**
+
+### Vytvoříme drátěný model značky
+Obkreslíme všechny tvary tenkou kontrastní barvou tak, abychom byli vždy co nejvíce ve středu rastru. Svislé a vodorovné čáry kreslíme tak, že zapneme mřížku **View | Page Grid**.
+
+![Prekreslený drátěný model](https://github.com/raugustyn/BetaNM/blob/master/Heap/OvocnySad02.png)
+
+### Nasílíme odpovídajícím způsobem tloušťky čar
+Nasílíme tloušťky čar tak, aby odpovídaly rastrovému podkladu. Poté vybereme všechny elementy kresby, abychom mohli odečíst její velikost.
+![Nasílené čáry](https://raw.githubusercontent.com/raugustyn/BetaNM/master/Heap/OvocnySad04.png)
+
+### Nastavíme velikost papíru na velikost kresby
+![Správná velikost papíru](https://raw.githubusercontent.com/raugustyn/BetaNM/master/Heap/OvocnySad05.png)
+
+
