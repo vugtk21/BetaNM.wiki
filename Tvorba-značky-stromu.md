@@ -25,4 +25,4 @@ Nasílíme tloušťky čar tak, aby odpovídaly rastrovému podkladu. Poté vybe
 ### Nastavíme velikost papíru na velikost kresby
 ![Správná velikost papíru](https://raw.githubusercontent.com/raugustyn/BetaNM/master/Heap/OvocnySad05.png)
 
-
+Tím máme hotovu vektorovou značku odpovídající rastrovému podkladu, která má kresbu od okraje k okraji [ke stažení zde](https://raw.githubusercontent.com/raugustyn/BetaNM/master/Heap/ovocny_sad_03.svg).
