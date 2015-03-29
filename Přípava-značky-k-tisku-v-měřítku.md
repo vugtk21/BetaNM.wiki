@@ -24,6 +24,6 @@ Pokud vytvoříme kopii mapové kompozice a změníme měřítko na 1:500, je vi
 ![Mapová kompozice 1:500] (https://raw.githubusercontent.com/raugustyn/BetaNM/master/Heap/PrintComposerScale500.png)
 
 ### Kontrola velikosti značky
-Jestliže do mapy umístíme obdélníček o šířce 10mm, snadno ověříme že se nám značka o šířce 10 metrů zobrazila v šířce 10mm, což odpovídá očekávané hodnotě v měřítku 1:1000.
+Jestliže do mapy umístíme obdélník o šířce 10mm, snadno ověříme že se nám značka o šířce 10 metrů zobrazila v šířce 10mm, což odpovídá očekávané hodnotě v měřítku 1:1000.
 
 ![Kontrola velikosti značky](https://raw.githubusercontent.com/raugustyn/BetaNM/master/Heap/SizeMeasureRectangle.png)
