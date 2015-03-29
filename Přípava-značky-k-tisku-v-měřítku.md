@@ -1,4 +1,4 @@
-# Přípava značky k tisku v měřítku
+# Příprava značky k tisku v měřítku
 QGIS funguje podobně jako ostatní GIS systémy, proto umožňuje nastavení velikosti značek a jejich parametrů buď v `milimetrech`, nebo v tzv. `mapových jednotkách`. Nastavení hodnot v `milimetrech` znamená, že jak na obrazovce, tak na papírovém výtisku bude hodnota odpovídat nastavení. To není často vhodné, jestliže chceme při přípravě vidět přesnou kopii kresby tak, jak bude na výsledném tisku nezávisle na zvětšení. V takovém případě volíme nastavení v `mapových jednotkách`, což jsou až na výjimky metry zobrazovací roviny mapy. Zároveň musíme znát měřítko tisku, kterému bude naše kresba a symbolika značek odpovídat. To platí jak pro bodové, tak liniové prvky případně výplně ploch.
 
 ### Projekt a testovací data
