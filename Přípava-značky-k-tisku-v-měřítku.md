@@ -4,6 +4,21 @@ QGIS funguje podobně jako ostatní GIS systémy, proto umožňuje nastavení ve
 ### Projekt a testovací data
 Vytvoříme prázdný projekt s jednoduchou kresbou ve vrstvách z adresáře misc. Předpokládejme měřítko tisku 1:1000.
 
+![Testovací projekt](https://raw.githubusercontent.com/raugustyn/BetaNM/master/Heap/TestProject01.png)
+### Nastavení bodové značky
 1. Nastavíme výběrový box `Symbol layer type` na hodnotu `SVG Marker`.
 2. Hodnotu `Size` nastavíme na `10` `Map Unit`.
 3. Vybereme značku ze souboru `ovocny_sad_pok.svg`.
+4. Nastavíme hodnotu `Anchor point` ve svislém směru na `Bottom`, protože naše značka má vztažný bod ve středu dole.
+
+![Vlastnosti bodové značky](https://raw.githubusercontent.com/raugustyn/BetaNM/master/Heap/MarkerToSVG.png)
+
+### Symbolizovaná kresba
+![Symbolizovaná kresba](https://raw.githubusercontent.com/raugustyn/BetaNM/master/Heap/TestProject02.png)
+### Mapová kompozice v měřítku 1:1 000
+![Mapová kompozice 1:1 000] (https://raw.githubusercontent.com/raugustyn/BetaNM/master/Heap/PrintComposerScale1000.png)
+
+### Mapová kompozice v měřítku 1:500
+Pokud vytvoříme kopii mapové kompozice a změníme měřítko na 1:500, je vidět že kresba včetně velikost značek se dvakrát zvětší.
+
+![Mapová kompozice 1:500] (https://raw.githubusercontent.com/raugustyn/BetaNM/master/Heap/PrintComposerScale500.png)
