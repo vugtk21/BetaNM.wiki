@@ -32,3 +32,5 @@ Jestliže do mapy umístíme obdélník o šířce 10mm, snadno ověříme že s
 
 ### Ověření tisku v PDF
 Tisk a jeho rozměry lze snadno ověřit také tiskem do formátu PDF a měřením ve vygenerovaném souboru.
+[Tisk v měřítku 1:1 000](https://raw.githubusercontent.com/raugustyn/BetaNM/master/Heap/TestPrintScale1000.pdf)
+[Tisk v měřítku 1:500](https://raw.githubusercontent.com/raugustyn/BetaNM/master/Heap/TestPrintScale500.pdf)
