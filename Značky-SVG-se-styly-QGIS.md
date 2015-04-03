@@ -4,9 +4,11 @@ Jestliže chceme vytvořit značku SVG, kterou budeme přebarvovat pomocí edito
 Vše uděláme tak, že značku namalujeme, například v Inkscape a po uložení otevřeme ve vhodném textovém editoru. Pro všechny prvky kresby, pro které chceme nastavovat vlastnosti pomocí editoru QGIS, najdeme hodnotu style.
 
 Původní, pevně stanovené vlastnosti:
+
     style="fill:#FFF;stroke:none;stroke-width:0.461;..."
 
 Doplníme o identifikátory QGIS:
-    style="fill:param(fill) #FFF;stroke:param(outline) none;stroke-width:param(outline-width) 0.461;..."
+
+    style="fill:_param(fill)_ #FFF;stroke:_param(outline)_ none;stroke-width:_param(outline-width)_ 0.461;..."
 
 Samozřejmě můžeme přebírat pouze některé vlastnosti, ne všechny.
