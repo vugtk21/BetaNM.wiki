@@ -12,6 +12,7 @@ Doplníme o identifikátory QGIS tam, kde je chceme z QGIS nastavovat:
     style="fill:_param(fill)_ #FFF;stroke:_param(outline)_ none;stroke-width:_param(outline-width)_ 0.461;..."
 
 
+Poté již v editoru QGIS lze nastavovat zvolené grafické vlastnosti značky:
 ![](https://raw.githubusercontent.com/raugustyn/BetaNM/master/Heap/SVGSetProperties.png)
 
 Vzorová značka je v souboru [2_10_dreveny_prebarvovaci.svg](https://raw.githubusercontent.com/raugustyn/BetaNM/master/Heap/2_10_dreveny_prebarvovaci.svg)
